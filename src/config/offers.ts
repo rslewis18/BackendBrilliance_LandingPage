@@ -60,7 +60,7 @@ export const OFFER_CONFIG = {
   policies: {
     selectedOffer: "Backend Brilliance Solution",
     billingNote:
-      "Get Found is a one-time $495 build (optional Keep-It-Fresh Care Plan $249/mo). AI Front Desk is $750 setup + $497/mo. Complete Customer Growth System is $997 setup + $697/mo.",
+      "Get Found (Google Presence Management) is a $495 setup plus $299/mo. AI Front Desk is $750 setup + $497/mo. Complete Customer Growth System is $997 setup + $697/mo.",
     setupFeeLanguage:
       "Any one-time setup fee, if applicable, will be confirmed before work begins.",
     cancellation:
@@ -77,22 +77,22 @@ export const OFFER_CONFIG = {
   offers: {
     getFound: {
       key: "getFound",
-      name: "Get Found \u2014 Google Visibility Build",
-      price: "$495",
-      priceQualifier: "one-time",
-      setupFee: "No separate setup fee \u2014 the $495 build covers setup",
+      name: "Get Found \u2014 Google Presence Management",
+      price: "$299",
+      priceQualifier: "per month",
+      setupFee: "$495 one-time setup to get it running",
       shortDescription:
-        "A done-for-you Google Business Profile build that helps local shops get found on Google.",
+        "We run your Google Business Profile every month \u2014 posts, photos, reviews, rankings \u2014 so customers keep finding you.",
       positioning:
-        "The front door: a complete, accurate Google listing \u2014 categories, services, photos, hours, and a review engine \u2014 built for you.",
+        "The front door: a complete Google listing built for you, then managed monthly \u2014 categories, services, photos, a review engine, and a monthly report showing where you rank.",
       ctaLabel: "Book a Conversation",
       ctaBehavior: "calendar",
       features: [
-        "Complete Google Business Profile build or cleanup",
-        "Categories, services, photos, and hours set correctly",
-        "Review request flow so happy customers build your rating",
-        "Live within 7 business days of receiving your business info",
-        "Optional Keep-It-Fresh Care Plan at $249/mo to keep it current",
+        "Complete Google Business Profile build or cleanup ($495 setup)",
+        "Weekly Google posts and fresh photos, done for you",
+        "Review engine \u2014 requests go out, every review gets answered",
+        "Monthly rank-grid report: where you show up, block by block",
+        "Month-to-month \u2014 no contract, cancel anytime",
       ],
     },
     aiFrontDesk: {

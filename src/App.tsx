@@ -171,7 +171,7 @@ function HomePage() {
                 call, and turn more inquiries into booked jobs.
               </p>
               <p className="vertical-hero-offer">
-                Start with the Google Visibility Build — $495 one-time, done
+                Start with Google Presence Management — $495 setup + $299/mo, done
                 for you.
               </p>
             </motion.div>

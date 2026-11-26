@@ -92,7 +92,7 @@ export function GetFoundPage() {
   return (
     <>
       <PageMeta
-        description="When customers Google your business, what do they see? Backend Brilliance builds out your entire Google presence done-for-you — $495 one-time."
+        description="When customers Google your business, what do they see? Backend Brilliance builds out your entire Google presence done-for-you — $495 setup, then $299/mo managed for you."
         path="/get-found"
         title="Get Found on Google | Backend Brilliance"
       />
@@ -142,7 +142,7 @@ export function GetFoundPage() {
               </a>
             </motion.div>
             <motion.p className="vertical-microline" {...reveal}>
-              $495 one-time · Done-for-you · Nothing technical needed on your end
+              $495 setup · $299/mo managed · Done-for-you · Nothing technical needed on your end
             </motion.p>
           </section>
 
@@ -205,20 +205,17 @@ export function GetFoundPage() {
 
           <section className="vertical-pricing section-shell" aria-labelledby="getfound-care">
             <motion.div className="vertical-section-heading centered" {...reveal}>
-              <p className="vertical-eyebrow">Keep it fresh</p>
+              <p className="vertical-eyebrow">Managed monthly</p>
               <h2 id="getfound-care">Stay visible after the build.</h2>
             </motion.div>
             <motion.div className="vertical-pricing-card" {...reveal}>
-              <p className="vertical-eyebrow">Keep-It-Fresh Care Plan</p>
+              <p className="vertical-eyebrow">Google Presence Management</p>
               <p className="vertical-price">
-                <strong>$249</strong>
+                <strong>$299</strong>
                 <span>/month</span>
               </p>
               <p>
-                Google posts, review responses, photo updates, and visibility
-                monitoring — plus missed-call text-back, new-lead notifications,
-                and a plain-English monthly report. Optional, month-to-month,
-                cancel anytime.
+                Weekly Google posts, fresh photos, every review answered, Q&A monitored, and a monthly rank-grid report showing where you show up on the map — plus missed-call text-back and new-lead notifications. It starts with the $495 build above. Month-to-month, cancel anytime.
               </p>
               <a
                 className="button button-primary vertical-primary"
