@@ -930,6 +930,10 @@ export function SiteFooter({ onBookingClick }: { onBookingClick?: () => void }) 
         <div className="vertical-footer-brand">
           <strong>Backend Brilliance</strong>
           <p>Done-for-you Google visibility and customer growth systems for local service businesses.</p>
+          <p>
+            Based in Weirton, West Virginia — serving local service businesses
+            in Weirton, Steubenville, Wheeling, Pittsburgh, and Morgantown.
+          </p>
         </div>
         <nav aria-label="Footer">
           <div className="vertical-footer-col">
@@ -943,6 +947,7 @@ export function SiteFooter({ onBookingClick }: { onBookingClick?: () => void }) 
               Book a Conversation
             </a>
             <a href={LINKS.supportEmail}>Contact</a>
+            <a href="tel:+13049317167">Call (304) 931-7167</a>
           </div>
         </nav>
       </div>
