@@ -111,6 +111,29 @@ const approachSteps = [
   },
 ];
 
+const commonQuestions = [
+  {
+    title: "What Is Google Presence Management?",
+    line: "What we actually do on your Google profile every month, in plain terms.",
+    href: "/what-is-google-presence-management/",
+  },
+  {
+    title: "AI Front Desk vs. Answering Service",
+    line: "The real difference, and which one fits a business that misses calls.",
+    href: "/ai-front-desk-vs-answering-service/",
+  },
+  {
+    title: "How to Stop Missing Calls at Your HVAC or Plumbing Company",
+    line: "Where calls get lost, and the fixes that catch them.",
+    href: "/stop-missing-calls-hvac-plumbing/",
+  },
+  {
+    title: "Backend Brilliance vs. Merchynt (Paige)",
+    line: "Side by side: what's included, what isn't, and who each one fits.",
+    href: "/backend-brilliance-vs-merchynt/",
+  },
+];
+
 function HomePage() {
   const shouldReduceMotion = useReducedMotion();
   const reveal = shouldReduceMotion
@@ -259,6 +282,33 @@ function HomePage() {
               unnecessary complexity — just useful technology that captures
               more of the opportunities already coming your way.
             </motion.p>
+          </section>
+
+          <section
+            className="vertical-common-questions section-shell"
+            id="home-questions"
+            aria-labelledby="home-questions-heading"
+          >
+            <motion.div className="vertical-section-heading centered" {...reveal}>
+              <p className="vertical-eyebrow">Straight answers</p>
+              <h2 id="home-questions-heading">Common Questions</h2>
+            </motion.div>
+            <div className="vertical-questions-grid">
+              {commonQuestions.map(({ title, line, href }) => (
+                <motion.a
+                  className="vertical-question-card"
+                  href={href}
+                  key={href}
+                  {...reveal}
+                >
+                  <h3>{title}</h3>
+                  <p>{line}</p>
+                  <span>
+                    Read the answer <ArrowRight size={16} />
+                  </span>
+                </motion.a>
+              ))}
+            </div>
           </section>
 
           <section className="vertical-final-cta section-shell">

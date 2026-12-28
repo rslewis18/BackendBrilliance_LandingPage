@@ -5146,3 +5146,64 @@ h1 {
     min-height: 0;
   }
 }
+
+/* Common questions (homepage links to answer pages) */
+.vertical-questions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.vertical-question-card {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  border: 1px solid rgba(245, 242, 235, 0.14);
+  border-radius: 18px;
+  padding: 20px;
+  background:
+    radial-gradient(circle at 12% 16%, rgba(229, 57, 53, 0.08), transparent 10rem),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.082), rgba(255, 255, 255, 0.035));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.vertical-question-card:hover,
+.vertical-question-card:focus-visible {
+  border-color: rgba(229, 57, 53, 0.55);
+}
+
+.vertical-question-card h3,
+.vertical-question-card p {
+  margin: 0;
+}
+
+.vertical-question-card h3 {
+  color: white;
+  font-size: 1.02rem;
+  line-height: 1.25;
+}
+
+.vertical-question-card p {
+  color: rgba(245, 242, 235, 0.64);
+  font-size: 0.91rem;
+  line-height: 1.5;
+}
+
+.vertical-question-card span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .vertical-questions-grid {
+    grid-template-columns: 1fr;
+  }
+}
